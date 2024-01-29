@@ -1,0 +1,1 @@
+Data files are found in the [Codes tab](https://github.com/StructuralGenomicsConsortium/CNP26_DENVRdrp_ReferenceCmpds) at the top of the page.
