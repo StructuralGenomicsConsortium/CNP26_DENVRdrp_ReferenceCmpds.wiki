@@ -2,7 +2,8 @@ In our efforts to identify new compounds that can be used to treat dengue viral 
 
 We re-synthesized Novartis reported [DENV RdRp inhibitor, cmpd#27](https://pubs.acs.org/doi/10.1021/acs.jmedchem.6b00143).
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP26_DENVRdrp_ReferenceCmpds/assets/108078845/9d24f1a4-2724-4687-9623-a352f4bb8885)
+<img width="872" alt="image" src="https://github.com/StructuralGenomicsConsortium/CNP26_DENVRdrp_ReferenceCmpds/assets/108078845/36878b30-060a-4ad9-865b-ae85406e14c7">
+
 
 
 ***
