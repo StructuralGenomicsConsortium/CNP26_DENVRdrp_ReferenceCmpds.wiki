@@ -13,9 +13,11 @@
 
 
 ### Chemistry
-[[Synthetic Chemistry Summary]]
+[[Reference compound Novartis]]
 
-[[DENV Rdrp]]
+[[Compounds competing in the 'Green site']]  
+
+[[Other compounds from literature]]
 
 
 
