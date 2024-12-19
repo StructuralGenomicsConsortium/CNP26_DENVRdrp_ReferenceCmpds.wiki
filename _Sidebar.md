@@ -1,20 +1,22 @@
-### Background
+[[The Story So Far]]
+
+### General  
 
 [[Rules of Participation]]
 
 [[Origins of this Project]]
 
-[[Tools and assays]]
+[[People contributing to this project]]  
+
+[[Other repositories]]
+
+
+
+### Chemistry
+[[Synthetic Chemistry Summary]]
 
 [[DENV Rdrp]]
 
-[[The Story So Far]]
-
-
-### Synthetic Chemistry at UCL
-[[Synthetic Chemistry Summary]]
-
-[[Desirable Compounds Not Yet Synthesized]]
 
 
 ### Sources of Data
