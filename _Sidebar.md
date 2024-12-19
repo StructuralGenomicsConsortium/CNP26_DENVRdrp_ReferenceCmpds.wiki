@@ -1,5 +1,3 @@
-[[The Story So Far]]
-
 ### General  
 
 [[Rules of Participation]]
