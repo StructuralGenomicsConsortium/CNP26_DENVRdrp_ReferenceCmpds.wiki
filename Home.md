@@ -7,3 +7,5 @@ To explore this wiki, please use the sidebar on the right.
 
 ***
 
+
+CC(C)C1=CON=C1CNC=2C=CN=C(C2)S(=O)(=O)F
